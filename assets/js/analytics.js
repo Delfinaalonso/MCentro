@@ -1,8 +1,8 @@
 /* Materiales Centro — Google Analytics (GA4), instalado vía Google tag
-   (contenedor GTM-TQDBLFRK, generado directo desde la propiedad
-   "Materiales Centro" en analytics.google.com). */
+   (contenedor GTM-TLHWD7XR, de la cuenta oficial de Materiales Centro
+   en analytics.google.com). */
 (function(){
-  var GTM_ID = 'GTM-TQDBLFRK';
+  var GTM_ID = 'GTM-TLHWD7XR';
 
   var s = document.createElement('script');
   s.async = true;
